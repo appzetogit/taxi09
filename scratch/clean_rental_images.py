@@ -4,6 +4,8 @@
 import sys
 from PIL import Image
 
+import utils.transport
+import utils.session
 def clean(src, dst, thresh=206, pad=8):
     im = Image.open(src).convert("RGBA")
     flat = Image.new("RGB", im.size, (255, 255, 255))
